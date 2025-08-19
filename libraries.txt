@@ -1,0 +1,12 @@
+# Wokwi Library List
+# See https://docs.wokwi.com/guides/libraries
+
+# Automatically added based on includes:
+RTClib
+
+dhtESP32-rmt
+LiquidCrystal I2C
+LiquidCrystal
+DHT sensor library for ESPx
+Servo
+ESP32Servo

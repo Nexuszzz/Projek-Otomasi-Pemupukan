@@ -1,0 +1,10 @@
+{
+  "name": "soil-sensor",
+  "author": "D4JTD_Naufal Muhammad dzaka",
+  "pins": [
+    "VCC",
+    "GND",
+    "A0"
+  ],
+  "controls": []
+}
